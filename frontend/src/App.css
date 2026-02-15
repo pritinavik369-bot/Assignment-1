@@ -1,0 +1,182 @@
+/* Main App Styles */
+#root {
+  width: 100%;
+}
+
+/* Landing Page */
+.landing-page {
+  width: 100%;
+  font-family: 'Inter', sans-serif;
+  color: #333;
+}
+
+.hero {
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');
+  background-size: cover;
+  background-position: center;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #D4AF37;
+  /* Gold */
+}
+
+.hero p {
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+  max-width: 800px;
+}
+
+.cta-button {
+  background-color: #D4AF37;
+  color: black;
+  border: none;
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.cta-button:hover {
+  transform: translateY(-2px);
+  background-color: #b5952f;
+}
+
+/* Sections */
+.overview,
+.amenities,
+.about-us,
+.footer {
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.overview {
+  background-color: #fff;
+}
+
+.amenities {
+  background-color: #f8f9fa;
+}
+
+.amenities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.amenity-card {
+  padding: 2rem;
+  background: white;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  transition: transform 0.2s;
+}
+
+.amenity-card:hover {
+  transform: translateY(-5px);
+}
+
+.amenity-card h3 {
+  color: #D4AF37;
+}
+
+.about-us {
+  background-color: #1a1a1a;
+  color: white;
+}
+
+.footer {
+  background-color: #111;
+  color: #999;
+  padding: 2rem;
+}
+
+/* Auth Pages */
+.login-container,
+.admin-dashboard {
+  max-width: 800px;
+  margin: 5rem auto;
+  padding: 2rem;
+  background: white;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  color: #333;
+}
+
+.login-container {
+  max-width: 400px;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+  text-align: left;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 0.8rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+button[type="submit"] {
+  width: 100%;
+  background-color: #D4AF37;
+  color: #fff;
+}
+
+.error {
+  color: red;
+  margin-bottom: 1rem;
+}
+
+/* Admin Dashboard */
+.content-editor {
+  margin-top: 2rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+textarea {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #eee;
+  border-radius: 4px;
+  font-family: inherit;
+}
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+}
